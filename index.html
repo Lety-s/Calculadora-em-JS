@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <div class = "container">
+
+        <h1> Calculadora </h1> 
+       
+        <p class="input"> </p>
+                
+        <div class="box">
+
+            <button class="bott_menor" onclick="clean()"> C </button>
+            <button class="bott_menor" onclick="back()"> < </button>
+            <button class="bott_menor" onclick="insert('/')"> / </button>
+            <button class="bott_menor"onclick="insert('*')" > * </button>          
+            
+            <button class="bott_menor" onclick="insert('7')"> 7 </button>
+            <button class="bott_menor" onclick="insert('8')"> 8 </button>
+            <button class="bott_menor" onclick="insert('9')"> 9 </button>
+            <button class="bott_menor"onclick="insert('-')"> - </button>                 
+            
+            <button class="bott_menor" onclick="insert('4')"> 4 </button>
+            <button class="bott_menor" onclick="insert('5')"> 5 </button>
+            <button class="bott_menor" onclick="insert('6')"> 6 </button>
+            <button class="bott_menor" onclick="insert('+')"> + </button>
+            <button class="bott_menor" onclick="insert('1')"> 1 </button>
+            <button class="bott_menor" onclick="insert('2')"> 2 </button>
+            <button class="bott_menor" onclick="insert('3')"> 3 </button>
+                
+            <button class="bott_maior_v" onclick="calculate()"> = </button>
+            <button class="bott_maior_h"onclick="insert('0')"> 0 </button>               
+            <button class="bott_menor" onclick="insert('.')"> . </button>    
+               
+        </div>
+         
+    </div>  
+    <p>&copy Letycia Silva</p>
+    <script src="script.js"></script>
+   
+</body>
+</html>
