@@ -1,0 +1,3 @@
+The objective of this project was to develop a calculator with basic operations using JavaScript, HTML, and CSS, with the purpose of improving fundamental knowledge of the JavaScript language, reviewing hypertext structures in HTML, and developing styling through CSS using display grid and div alignment.
+
+O objetivo do projeto foi desenvolver uma calculadora com operações básicas utilizando JavaScript, HTML e CSS, com a finalidade de aprimorar conhecimentos básicos da linguagem JavaScript, revisar estruturas de hipertexto em HTML e desenvolver a estilização por meio do CSS, utilizando display grid e alinhamento de divs.
